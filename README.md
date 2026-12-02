@@ -78,15 +78,6 @@ This removes `~/.undo.sh` and the `source` line from your rc files. Your trash a
 - Cross-filesystem moves copy instead of rename, so large trees are slow to trash.
 - Trash grows until you run `undo clean`.
 
-## Roadmap
-
-- [ ] Multi-level undo (`undo 3`)
-- [ ] Interactive picker with fzf (`undo --pick`)
-- [ ] Hooks for `sed -i` and `>` redirects
-- [ ] Rust or Go rewrite with a real database
-- [ ] Btrfs/ZFS snapshot support
-- [ ] fish shell support
-
 ## Contributing
 
 Issues and pull requests are welcome. Keep changes POSIX-friendly where possible and test in both bash and zsh.
